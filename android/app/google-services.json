@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "174425857514",
+    "firebase_url": "https://mms-master.firebaseio.com",
+    "project_id": "mms-master",
+    "storage_bucket": "mms-master.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174425857514:android:a0bc099f4bc8eae275e693",
+        "android_client_info": {
+          "package_name": "com.example.mms_master"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "174425857514-jqvtr436h4800vd3ammk039e6e08mr5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2m4puztRbCFol0oXbNqjlNHYcj9fl_yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "174425857514-jqvtr436h4800vd3ammk039e6e08mr5n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "174425857514-fu6m4q6q3llnvmgko2huar27h5qtjs9t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mmsMaster"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
